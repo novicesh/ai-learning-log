@@ -35,7 +35,7 @@ AI 활용 능력과 소프트웨어 개발 능력을 키우기 위한 학습 기
 - [x] GitHub Trending 탐색
 - [x] 오픈소스와 라이선스
 - [x] 첫 번째 Repository 생성
-- [ ] README 수정 및 Commit 실습
+- [x] README 수정 및 Commit 실습
 
 ---
 
